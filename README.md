@@ -32,15 +32,25 @@ Implemented algorithms with:
 Constant time O(1)
 
 Logarithmic time O(log n)
+
 Linear time O(n)
+
 Quadratic time O(n²)
+
 Execution time measured for increasing input sizes
+
 Results visualized using plots (log-scale used for clarity)
+
 Task 2: Best, Average, and Worst Case Analysis
+
 Implemented:
+
 Linear Search
+
 Binary Search
+
 Execution time measured for best, average, and worst cases
+
 Performance compared using plots
 
 Task 3: Recursion and Recurrence Validation
@@ -48,9 +58,13 @@ Task 3: Recursion and Recurrence Validation
 Implemented:
 
 Factorial (recursive)
+
 Fibonacci (naive recursion)
+
 Fibonacci (dynamic programming)
+
 Function call counts and execution times compared
+
 Demonstrates the benefit of optimization using memorization
 
 Task 4: Solving Recurrences Through Code
@@ -64,20 +78,34 @@ T(n) = 2T(n/2) + n
 Recursive call growth analyzed and validated against theoretical complexity
 
 Project Structure
+
 ├── analysis.ipynb # Jupyter Notebook containing all tasks
+
 ├── README.md # Project overview and instructions
+
 ├── requirements.txt # Python dependencies
+
 └── plots/ # Generated plots (optional if embedded in notebook)
 How to Run
+
 Install the required dependencies:
+
 pip install -r requirements.txt
+
 Open the Jupyter Notebook:
+
 jupyter notebook analysis.ipynb
+
 Run all cells sequentially to reproduce results and plots.
+
 Tools & Libraries Used
+
 Python 3
+
 Jupyter Notebook
+
 matplotlib (for plotting)
+
 standard Python libraries (time, random, functools)
 
 Observations
